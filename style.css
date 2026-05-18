@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* header{
+    padding-top: 10px;
+} */
+#header img{
+    width: 100px;
+ }
+ header #header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ #header ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin-right: 30px;
+ }
+ #header a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+ }
+ #header a:hover{
+    color: red;
+    text-decoration: underline;
+ }
+ #home{
+   margin-left: 100px;
+   margin-top: 250px;
+   position: relative;
+ }
+ #home h1{
+    font-family: "Playfair Display", serif;
+    margin-bottom: 40px;
+ }
+ #homecontant{
+   border: none;
+   width: 29%;
+ }
+ #homeImage{
+  position: absolute;
+  width: 60%;
+  height: 70vh;
+  right: 0;
+ }
+ #homeImage img{
+  position: absolute;
+  height: 100%;
+  top: -450px;
+  left: 200px;
+
+ }
+ 
+ #home p{
+   font-size: large;
+   margin: 40px 0px;
+ }
+ #home a{
+   text-decoration: none;
+   background-color: black;
+   color: white;
+   padding: 10px;
+   border-radius: 10px;
+ }
+ #about{
+   margin-left: 100px;
+   margin-top: 100px;
+ }
+ .headingcontainer{
+   text-align: center;
+ }
+ .headingcontainer h3{
+   color: green;
+ }
+ #aboutcontainer{
+   display: flex;
+   align-items: center;
+ }
+ .aboutImage img{
+      width: 80%;
+ }
+ #aboutcontents ul{
+   list-style: none;
+
+ }
+ #aboutcontents li{
+   font-weight: bold;
+   margin-bottom: 5px;
+ }
+ #aboutcontents p{
+   font-weight: bold;
+   text-align: justify;
+   margin-right: 30px;
+   margin-bottom: 30px;
+   font-size: large;
+ }
+ #skill{
+    margin-left: 100px;
+   margin-top: 100px;
+ }
+ #skillContainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+ }
+ .chartContainer{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+ }
+ .baseBar{
+  height: 3px;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  top: 30px;
+  border-radius: 10%;
+ }
+ #htmlBar{
+   height: 3px;
+   width: 89%;
+   background-color: orange;
+   position: absolute;
+   top: 30px;
+ }
+ #cssBar{
+   height: 3px;
+   width: 85%;
+   background-color: orange;
+   position: absolute;
+   top: 30px;
+ }
+ #javaBar{
+   height: 3px;
+   width: 83%;
+   background-color: orange;
+   position: absolute;
+   top: 30px;
+ }
+  #reactBar{
+   height: 3px;
+   width: 80%;
+   background-color: orange;
+   position: absolute;
+   top: 30px;
+ }
+ #iconContainder{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 25px;
+ }
+ .eachicon a{
+  font-size: 30px;
+  color: black;
+ }
+ .eachicon{
+  padding: 10px;
+ }
+ .eachicon:hover{
+  /* background-color: goldenrod; */
+  background-image: linear-gradient(40deg, red, orange, pink, blue);
+  border-radius: 50%;
+  animation-name: myAnim;
+  animation-duration: 5s;
+ }
+ .eachicon:hover a{
+  color: white;
+ }
+ @keyframes myAnim{
+  0%{transform: rotate(30deg);
+  background-image: linear-gradient(30deg, orange, red, pink, blue);}
+  25%{transform: rotate(-30deg);
+  background-image: linear-gradient(30deg, rgb(0, 255, 123), rgb(251, 255, 0), rgb(255, 192, 252), rgb(0, 191, 255));}
+  50%{transform: rotate(30deg);
+  background-image: linear-gradient(30deg, rgb(0, 255, 187), rgb(255, 0, 153), rgb(192, 242, 255), rgb(255, 0, 230));}
+  75%{transform: rotate(-30deg);
+  background-image: linear-gradient(30deg, brown,pink, red, rgb(0, 255, 123));}
+  100%{transform: rotate(30deg);
+  background-image: linear-gradient(30deg, rgb(178, 126, 28), rgb(186, 99, 99), rgb(215, 32, 62), rgb(176, 176, 230));}
+ }
+ footer p{
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: large;
+  /* margin-left: 100px; */
+ }
+ ::-webkit-scrollbar{
+  width: 10px;
+ }
+ ::-webkit-scrollbar-track{
+  background-color: brown;
+ }
+ ::-webkit-scrollbar-thumb{
+  background-color:blueviolet ;
+ }
+ /* for smooth behavior */
+ html{
+  scroll-behavior: smooth;
+ }
+
+ 
+ 
+ 
